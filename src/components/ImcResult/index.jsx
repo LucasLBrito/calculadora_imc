@@ -1,4 +1,5 @@
 import './ImcResult.css';
+import ImcBarChart from './ImcBarChart';
 
 const classifications = [
   { id: 'abaixo', label: 'Abaixo do peso',  min: 0, max: 18.5, color: '#93c5fd' },
@@ -42,26 +43,7 @@ const ImcResult = ({ data }) => {
         Seu IMC é <strong>{currentClass.label}</strong>
       </div>
 
-      <div className="bar-chart">
-        <div className="bar-segments">
-          {classifications.map((c) => (
-            <div
-              key={c.id}
-              className="bar-segment"
-              style={{ backgroundColor: c.color }}
-            >
-              {currentClass.id === c.id && <div className="bar-indicator"></div>}
-            </div>
-          ))}
-        </div>
-        <div className="bar-labels">
-          {classifications.map((c) => (
-            <div key={c.id} className="bar-label">
-              {c.label}
-            </div>
-          ))}
-        </div>
-      </div>
+      <ImcBarChart classifications={classifications} currentClass={currentClass} />
 
       <div className="recommendation">
         Recomendação: {getRecommendation(currentClass.id)}
