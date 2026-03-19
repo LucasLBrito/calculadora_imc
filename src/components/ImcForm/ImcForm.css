@@ -1,0 +1,70 @@
+.imc-form-container {
+  padding: 1rem;
+}
+
+.form-title {
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 2.5rem;
+  color: #1f2937;
+}
+
+.imc-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.input-group {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.input-label {
+  position: absolute;
+  top: -10px;
+  left: 12px;
+  background-color: #f1f5f9;
+  padding: 0 4px;
+  font-size: 0.85rem;
+  color: #2563eb;
+}
+
+.input-group input {
+  padding: 1rem 12px;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  font-size: 1rem;
+  background-color: transparent;
+  outline: none;
+  color: #374151;
+  width: 100%;
+}
+
+.input-group input:focus {
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 1px #1d4ed8;
+}
+
+.input-group input::placeholder {
+  color: #9ca3af;
+}
+
+.submit-btn {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #1d4ed8;
+}
